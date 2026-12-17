@@ -1,0 +1,1 @@
+const t={hidden:{opacity:0,y:20},visible:{opacity:1,y:0}},e=[.16,1,.3,1],a=(i=0)=>({initial:{opacity:0,y:36,scale:.97,filter:"blur(8px)"},whileInView:{opacity:1,y:0,scale:1,filter:"blur(0px)"},viewport:{once:!0,amount:.08,margin:"0px 0px -6% 0px"},transition:{duration:.9,delay:i,ease:e}});export{t as f,a as r};
